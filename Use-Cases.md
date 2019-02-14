@@ -54,3 +54,63 @@
 | Exceptions | |
 | Notes | |
 | Related Artifacts |[US 01.04.01]() |
+
+
+
+## 3. Searching
+### 3.1.1. Search Keywords
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | Search Keywords          |
+| Participating Actors     | Borrower          |
+| Goal      | To search for available books using all keywords input         |
+| Trigger     | Borrower clicks "Search" button            |
+| Precondition        | Book has a description, Books are available               |
+| Postcondition      | List of books whose description contains all keywords              |
+| Basic Flow | <ul><li>Borrower inputs keywords into search bar</li><li>System displays list of books matching all keywords</li></ul>|
+| Exceptions | |
+| Notes | |
+| Related Artificants |[US 03.01.01]() |
+
+### 3.2.1. Search Available
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | Search Available          |
+| Participating Actors     | Borrower          |
+| Goal      | To search for available books         |
+| Trigger     | <ul><li>Borrower selects "available" filter</li><li>Borrower clicks "search" button            |
+| Precondition        | Book has a description, owner, username, and status. Book is available</li></ul>|
+| Postcondition      | List of books available              |
+| Basic Flow | <ul><li>Borrower selects "available" filter</li><li>Borrower clicks "search"</li><li>System displays list of all available books</li></ul>|
+| Exceptions | |
+| Notes | |
+| Related Artificants |[US 03.02.01]() |
+
+## 4. Requesting
+### 4.1.1 Request Book
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | Request Book          |
+| Participating Actors     | Borrower          |
+| Goal      | To request available book         |
+| Trigger     | Borrower clicks "Request" button            |
+| Precondition        | Book is available               |
+| Postcondition      | Book status is changed to "Requested"              |
+| Basic Flow | <ul><li>Borrower requests available book</li><li>Book status changes to "Requested"</li></ul>|
+| Exceptions | |
+| Notes | |
+| Related Artificants |[US 04.01.01]() |
+
+### 4.2.1 View Requested
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | View Requested          |
+| Participating Actors     | Borrower          |
+| Goal      | View a list of books borrower requested        |
+| Trigger     | Borrower clicks "List Requested" button            |
+| Precondition        | There are books requested in a list               |
+| Postcondition      | List of books requested displayed             |
+| Basic Flow | <ul><li>Borrower selects "Requested List"</li><li>System displays list of requested books</li></ul>|
+| Exceptions | |
+| Notes | |
+| Related Artificants |[US 04.02.01]() |
