@@ -69,6 +69,53 @@
 | Notes | |
 | Related Artifacts |[US 01.05.01]() |
 
+## 2. User Profile
+### 2.1.1. Create profile
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | Create Profile          |
+| Participating Actors     | New User          |
+| Goal      | To create a profile with a unique username that has my contact information         |
+| Trigger     | A new user clicks create profile    |
+| Precondition        |   User does not have a profile            |
+| Postcondition      |    User has a profile with unique username that contains their contact info          |
+| Basic Flow | <ul><li>System Prompts new user for unique username<\li><li>User enters a unique username<\li><li>System prompts for contact information<\li><li>User enters contact information<\li><li>System creates a new user and signs them in<\li><\ul>|
+| Exceptions |<ul><li>Entered username is not unique<\li><li>User leaves username field empty<\li><li>user leaves contact information empty|<\li><\ul> |
+| Notes | |
+| Related Artifacts | [US 02.01.01]() |
+
+
+
+### 2.2.1. Edit Profile
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | Edit Profile   |
+| Participating Actors     | User          |
+| Goal      | To edit the contact information on my profile|
+| Trigger     | A user clicks edit contact information  |
+| Precondition        |   User has a profile with incorrect contact info    |
+| Postcondition      |    User has a profile with correct contact info         |
+| Basic Flow |<ul><li>System prompts for updated contact information<\li><li>User enters contact information<\li><li>System updates information and returns to userpage<\li><\ul> |
+| Exceptions |<ul><li>User leaves contact information blank<\li><\ul> |
+| Notes | |
+| Related Artifacts | [US 02.02.01]() |
+
+
+
+### 2.3.1. Search For Profile
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | Search For Profile   |
+| Participating Actors     | User          |
+| Goal      | To search for a user and have that profile displayed  |
+| Trigger     | A user clicks search for user   |
+| Precondition        |   Searchable profiles exist  |
+| Postcondition      |    Profile of searched user is displayed         |
+| Basic Flow |<ul><li>System prompts for searchable username<\li><li>User enters username<\li><li>System prompts for selection from similar username<\li><li> User selects profile<\li><li>System displays searched profile<\li><\ul> |
+| Exceptions |<ul><li>User leaves search blank<\li><li> Entered username doesn't match any users<\li><\ul> |
+| Notes | |
+| Related Artifacts | [US 02.03.01]() |
+
 
 
 ## 3. Searching
