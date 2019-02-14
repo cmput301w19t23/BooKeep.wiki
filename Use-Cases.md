@@ -11,4 +11,4 @@
 | Basic Flow | <ul><li>System prompts Book Owner to enter title, author, description and ISBN for the book</li><li>Book owner enters a title, author, description and ISBN for the book/ Book owner scans barcode</li><li>System adds new book to Book Owner's list of books</li></ul>|
 | Exceptions | |
 | Notes | |
-| Related Artificants | |
+| Related Artifacts |[US 01.01.01]() |
