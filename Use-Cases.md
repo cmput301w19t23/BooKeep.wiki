@@ -204,6 +204,20 @@
 | Notes | |
 | Related Artificants |[US 04.02.01]() |
 
+### 4.3.1 Book Request Notification
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | BookRequestNotification          |
+| Participating Actors     | Owner          |
+| Goal      | Display notification of request on Book Owner's book        |
+| Trigger     | Someone requests book owned by Book Owner            |
+| Precondition        | Status of book is available or requested               |
+| Postcondition      | Book owner notified of request on a book             |
+| Basic Flow | <ul><li>Someone requests book owned by Book Owner</li><li>System displays notification of book request to Book Owner</li></ul>|
+| Exceptions | |
+| Notes | |
+| Related Artificants |[US 04.03.01]() |
+
 
 ## 5. Accepting
 ### 5.1.1 Accept Request
