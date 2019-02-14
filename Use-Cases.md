@@ -185,19 +185,10 @@
 | Participating Actors     | Book Owner          |
 | Goal      | To specify a geo location for a borrower to get the book         |
 | Trigger     | Book Owner clicks the "Set Location" button             |
-| Precondition        | <ul><li>Logged in as the owner of the specific book</li>
-  		      	<li>There is an accepted borrower for a specific book</li></ul> |
-| Postcondition      | <ul><li>A valid geolgical location has been inputted</li>
-  		       <li>Owner hits the "Send Location" button</li></ul>|
-| Basic Flow | <ul><li>Owner clicks on a book with an accepted borrower</li>
-  	       <li>System brings up book information</li>
-  	       <li>Owner clicks "Set Location" button</li>
-	       <li>System brings up a location interface where geological location can be inputted</li>
-	       <li>Owner inputs a location</li>
-	       <li>Owner presses the "Send Location" button</li>
-	       <li>System has location inputted so a user can easily look it up</li></ul> |
-| Exceptions | <ul><li>Invalid Location</li>
-  	       <li>No accepted borrower</li></ul>|
+| Precondition        | <ul><li>Logged in as the owner of the specific book</li><li>There is an accepted borrower for a specific book</li></ul> |
+| Postcondition      | <ul><li>A valid geolgical location has been inputted</li><li>Owner hits the "Send Location" button</li></ul>|
+| Basic Flow | <ul><li>Owner clicks on a book with an accepted borrower</li><li>System brings up book information</li><li>Owner clicks "Set Location" button</li><li>System brings up a location interface where geological location can be inputted</li><li>Owner inputs a location</li><li>Owner presses the "Send Location" button</li><li>System has location inputted so a user can easily look it up</li></ul> |
+| Exceptions | <ul><li>Invalid Location</li><li>No accepted borrower</li></ul>|
 | Notes | Must be able to input proper geological coordinates|
 | Related Artificants | |
 
@@ -212,14 +203,9 @@
 | Participating Actors     | Book Borrower          |
 | Goal      | To get a geo location to meet and borrow a book         |
 | Trigger     | Book Borrower clicks the "Get Location" button             |
-| Precondition        | <ul><li>Logged in as a borrower</li>
-  		      	<li>The borrower has been accepted by the owner</li>
-			<li>The owner has already inputted a geological location</li></ul> |
+| Precondition        | <ul><li>Logged in as a borrower</li><li>The borrower has been accepted by the owner</li><li>The owner has already inputted a geological location</li></ul> |
 | Postcondition      | <ul><li>Location is displayed</li></ul>|
-| Basic Flow | <ul><li>User clicks on a book that has been accepted by the owner</li>
-  	       <li>System brings up book information</li>
-  	       <li>User clicks "Get Location" button</li></ul> |
-| Exceptions | <ul><li>No Location</li>
-  	       <li>Not accepted</li></ul>|
+| Basic Flow | <ul><li>User clicks on a book that has been accepted by the owner</li><li>System brings up book information</li><li>User clicks "Get Location" button</li></ul> |
+| Exceptions | <ul><li>No Location</li><li>Not accepted</li></ul>|
 | Notes | |
 | Related Artificants | |
