@@ -278,9 +278,62 @@
 | Related Artifacts | [US 05.03.01]() |
 
 
+## 8. Photographs
+### 8.1.1. Set Photograph
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | Set Photograph          |
+| Participating Actors     | Book Owner          |
+| Goal      | Attach a photograph to a book         |
+| Trigger     | Book Owner clicks attach photo             |
+| Precondition        | <ul><li>Logged in as an owner</li><li>Book has been uploaded</li></ul>|
+| Postcondition      | <ul><li>Picture for book has been uploaded</li></ul>|
+| Basic Flow | <ul><li>Owner clicks on a book<\li><li>System brings up book information<\li><li>Owner clicks "Upload Picture" button<\li><li>System brings up interface for uploading a picture</li><li>Owner inputs a picture to upload</li><li>Owner presses "Set Picture" button</li><li>System sets the picture uploaded as the books picture</li></ul> |
+| Exceptions | <ul><li>Invalid file type</li></ul>|
+| Notes | |
+| Related Artifacts | |
+
+
+
+
+## 8. Photographs
+### 8.2.1. Delete Photograph
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | Delete Photograph          |
+| Participating Actors     | Book Owner          |
+| Goal      | Delete a photograph of a book         |
+| Trigger     | Book Owner clicks delete photo             |
+| Precondition        | <ul><li>Logged in as an owner</li><li>Book has been uploaded and selected</li><li>There is a photo that has been uploaded for selected book</li></ul>|
+| Postcondition      | <ul><li>Picture for book has been deleted</li></ul>|
+| Basic Flow | <ul><li>Owner clicks on a book<\li><li>System brings up book information<\li><li>Owner clicks on a picture<\li><li>System brings up picture and interface for the picture</li><li>Owner presses "Delete" button</li><li>System deletes the picture</li></ul> |
+| Exceptions | |
+| Notes | |
+| Related Artifacts | |
+
+
+
+
+## 8. Photographs
+### 8.2.1. View Photograph
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | View Photograph          |
+| Participating Actors     | Book Borrower          |
+| Goal      | View a books photograph         |
+| Trigger     | Book Borrower clicks photo             |
+| Precondition        | <ul><li>Logged in as a borrower</li><li>Book has been selected</li><li>There is a photo that has been uploaded for selected book</li></ul>|
+| Postcondition      | <ul><li>Picture has been viewed</li></ul>|
+| Basic Flow | <ul><li>User clicks on a book<\li><li>System brings up book information<\li><li>User clicks on a picture<\li><li>System brings up picture</li></ul> |
+| Exceptions | |
+| Notes | |
+| Related Artifacts | |
+
+
+
 ## 9. Location
 ### 9.1.1. Set Location
-| **Ttitle** | **Description** |
+| **Title** | **Description** |
 |-----------------|:-------------|
 | Name     | Set Location          |
 | Participating Actors     | Book Owner          |
@@ -291,14 +344,14 @@
 | Basic Flow | <ul><li>Owner clicks on a book with an accepted borrower</li><li>System brings up book information</li><li>Owner clicks "Set Location" button</li><li>System brings up a location interface where geological location can be inputted</li><li>Owner inputs a location</li><li>Owner presses the "Send Location" button</li><li>System has location inputted so a user can easily look it up</li></ul> |
 | Exceptions | <ul><li>Invalid Location</li><li>No accepted borrower</li></ul>|
 | Notes | Must be able to input proper geological coordinates|
-| Related Artificants | |
+| Related Artifacts | |
 
 
 
 
 ## 9. Location
 ### 9.2.1. Get Location
-| **Ttitle** | **Description** |
+| **Title** | **Description** |
 |-----------------|:-------------|
 | Name     | Get Location          |
 | Participating Actors     | Book Borrower          |
@@ -309,4 +362,4 @@
 | Basic Flow | <ul><li>User clicks on a book that has been accepted by the owner</li><li>System brings up book information</li><li>User clicks "Get Location" button</li></ul> |
 | Exceptions | <ul><li>No Location</li><li>Not accepted</li></ul>|
 | Notes | |
-| Related Artificants | |
+| Related Artifacts | |
