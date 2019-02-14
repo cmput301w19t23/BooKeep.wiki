@@ -191,6 +191,64 @@
 | Related Artificants |[US 04.02.01]() |
 
 
+## 5. Accepting
+### 5.1.1 Accept Request
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | Accept Request   |
+| Participating Actors     | Book owner |
+| Goal      | To have a selected request accepted, and have all others declined |
+| Trigger     | Owner clicks on view requests  |
+| Precondition        |   There exists requests for the selected book  |
+| Postcondition      |    The book status is changed to accepted and all other requests are cancelled      |
+| Basic Flow |<ul><li>System displays all requests for the selected book<\li><li>User selects a request to accept<\li><li>System changes book status to accepted<\li><\ul>  |
+| Exceptions | |
+| Notes | |
+| Related Artifacts | [US 05.01.01]() |
+
+
+### 5.2.1 Decline Request
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | Decline Request   |
+| Participating Actors     | Book owner |
+| Goal      | To have a selected request declined |
+| Trigger     | Owner clicks on view requests  |
+| Precondition        |   There exists requests for the selected book  |
+| Postcondition      |    The book request is declined      |
+| Basic Flow |<ul><li>System displays all requests for the selected book<\li><li>User selects a request to decline<\li><li>System cancels book request<\li><\ul>  |
+| Exceptions | |
+| Notes | |
+| Related Artifacts | [US 05.02.01]() |
+
+
+### 5.3.1 Request Notification
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | Request Notification   |
+| Participating Actors     | Book Requester |
+| Goal      | Be informed when request is accepted |
+| Trigger     | Owner accepts my request  |
+| Precondition        |   User has requested a book   |
+| Postcondition      |   User is informed that their request is accepted |
+| Basic Flow |<ul><li>System displays notification<\li><li>User exits notification<\i><li>System cancels book request<\li><\ul>  |
+| Exceptions | User no longer exists |
+| Notes | |
+| Related Artifacts | [US 05.03.01]() |
+
+### 5.4.1 View accepted Requests
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | Request Notification   |
+| Participating Actors     | Book Requester |
+| Goal      | Be informed when request is accepted |
+| Trigger     | Owner accepts my request  |
+| Precondition        |   User has requested a book   |
+| Postcondition      |   User is informed that their request is accepted |
+| Basic Flow |<ul><li>System displays notification<\li><li>User exits notification<\i><li>System cancels book request<\li><\ul>  |
+| Exceptions | User no longer exists |
+| Notes | |
+| Related Artifacts | [US 05.03.01]() |
 ## 9. Location
 ### 9.1.1. Set Location
 | **Ttitle** | **Description** |
