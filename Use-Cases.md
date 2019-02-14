@@ -83,6 +83,20 @@
 | Notes | |
 | Related Artifacts |[US 01.06.01]() |
 
+### 1.7.1. Delete Book
+| **Ttitle** | **Description** |
+|-----------------|:-------------|
+| Name     | DeleteBook          |
+| Participating Actors     | Book Owner          |
+| Goal      | To delete a book from list of books owned         |
+| Trigger     | Book Owner clicks the "Delete" button             |
+| Precondition        |  Book owner selects book to be deleted             |
+| Postcondition      |  A book is deleted from book owner's list of books            |
+| Basic Flow | <ul><li>Book owner navigates to book details screen</li><li>Book owner clicks the delete button</li><li>Book is deleted and system returns to book list screen</li></ul>|
+| Exceptions | |
+| Notes | |
+| Related Artifacts |[US 01.07.01]() |
+
 ## 2. User Profile
 ### 2.1.1. Create profile
 | **Title** | **Description** |
