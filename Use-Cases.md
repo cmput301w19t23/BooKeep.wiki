@@ -380,10 +380,6 @@
 | Notes | |
 | Related Artifacts | |
 
-
-
-
-## 8. Photographs
 ### 8.2.1. Delete Photograph
 | **Title** | **Description** |
 |-----------------|:-------------|
@@ -398,10 +394,6 @@
 | Notes | |
 | Related Artifacts | |
 
-
-
-
-## 8. Photographs
 ### 8.3.1. View Photograph
 | **Title** | **Description** |
 |-----------------|:-------------|
@@ -415,8 +407,6 @@
 | Exceptions | |
 | Notes | |
 | Related Artifacts | |
-
-
 
 ## 9. Location
 ### 9.1.1. Set Location
@@ -433,10 +423,6 @@
 | Notes | Must be able to input proper geological coordinates|
 | Related Artifacts | |
 
-
-
-
-## 9. Location
 ### 9.2.1. Get Location
 | **Title** | **Description** |
 |-----------------|:-------------|
