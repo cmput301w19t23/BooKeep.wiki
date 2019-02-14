@@ -69,6 +69,20 @@
 | Notes | |
 | Related Artifacts |[US 01.05.01]() |
 
+### 1.6.1. View and Edit Book Details
+| **Ttitle** | **Description** |
+|-----------------|:-------------|
+| Name     | View and Edit Book Details         |
+| Participating Actors     | Book Owner          |
+| Goal      | To display and edit the details of a book         |
+| Trigger     | Book Owner clicks on book list item/Book Owner clicks "Edit" button on details page             |
+| Precondition        |  Book Owner has at least one book item in book list             |
+| Postcondition      |  Details of a book is displayed/ Book details updated            |
+| Basic Flow | <ul><li>Book Owner clicks on book list item</li><li>System displays book details</li><li>Book owner clicks "Edit" button</li><li>System prompts book owner to edit details of book</li><li>Book Owner clicks save</li><li>System displays updated book details</li></ul>|
+| Exceptions | |
+| Notes | |
+| Related Artifacts |[US 01.06.01]() |
+
 ## 2. User Profile
 ### 2.1.1. Create profile
 | **Title** | **Description** |
