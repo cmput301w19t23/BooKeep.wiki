@@ -55,6 +55,20 @@
 | Notes | |
 | Related Artifacts |[US 01.04.01]() |
 
+### 1.5.1. View List of Books Owned Filtered By Status
+| **Ttitle** | **Description** |
+|-----------------|:-------------|
+| Name     | ViewListOfBooksOwnedFilteredByStatus          |
+| Participating Actors     | Book Owner          |
+| Goal      | To display the list of books owned with a particular status         |
+| Trigger     | Book Owner sets book list filter to a particular status             |
+| Precondition        |  Book owner is on the book list page             |
+| Postcondition      |  List of books with a particular status is displayed            |
+| Basic Flow | <ul><li>Book owner sets list filter to particular status</li><li>List of books with particular status is displayed</li></ul>|
+| Exceptions | |
+| Notes | |
+| Related Artifacts |[US 01.05.01]() |
+
 
 
 ## 3. Searching
