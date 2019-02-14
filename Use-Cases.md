@@ -107,8 +107,8 @@
 | Trigger     | A new user clicks create profile    |
 | Precondition        |   User does not have a profile            |
 | Postcondition      |    User has a profile with unique username that contains their contact info          |
-| Basic Flow | <ul><li>System Prompts new user for unique username<\li><li>User enters a unique username<\li><li>System prompts for contact information<\li><li>User enters contact information<\li><li>System creates a new user and signs them in<\li><\ul>|
-| Exceptions |<ul><li>Entered username is not unique<\li><li>User leaves username field empty<\li><li>user leaves contact information empty|<\li><\ul> |
+| Basic Flow | <ul><li>System Prompts new user for unique username<li>User enters a unique username<li>System prompts for contact information<li>User enters contact information<li>System creates a new user and signs them in<\ul>|
+| Exceptions |<ul><li>Entered username is not unique<li>User leaves username field empty<li>user leaves contact information empty|<\ul> |
 | Notes | |
 | Related Artifacts | [US 02.01.01]() |
 
@@ -123,8 +123,8 @@
 | Trigger     | A user clicks edit contact information  |
 | Precondition        |   User has a profile with incorrect contact info    |
 | Postcondition      |    User has a profile with correct contact info         |
-| Basic Flow |<ul><li>System prompts for updated contact information<\li><li>User enters contact information<\li><li>System updates information and returns to userpage<\li><\ul> |
-| Exceptions |<ul><li>User leaves contact information blank<\li><\ul> |
+| Basic Flow |<ul><li>System prompts for updated contact information<li>User enters contact information<li>System updates information and returns to userpage<\ul> |
+| Exceptions |<ul><li>User leaves contact information blank<\ul> |
 | Notes | |
 | Related Artifacts | [US 02.02.01]() |
 
@@ -139,8 +139,8 @@
 | Trigger     | A user clicks search for user   |
 | Precondition        |   Searchable profiles exist  |
 | Postcondition      |    Profile of searched user is displayed         |
-| Basic Flow |<ul><li>System prompts for searchable username<\li><li>User enters username<\li><li>System prompts for selection from similar username<\li><li> User selects profile<\li><li>System displays searched profile<\li><\ul> |
-| Exceptions |<ul><li>User leaves search blank<\li><li> Entered username doesn't match any users<\li><\ul> |
+| Basic Flow |<ul><li>System prompts for searchable username<li>User enters username<li>System prompts for selection from similar username<li> User selects profile<li>System displays searched profile<\ul> |
+| Exceptions |<ul><li>User leaves search blank<li> Entered username doesn't match any users<\ul> |
 | Notes | |
 | Related Artifacts | [US 02.03.01]() |
 
@@ -242,7 +242,7 @@
 | Trigger     | Owner clicks on view requests  |
 | Precondition        |   There exists requests for the selected book  |
 | Postcondition      |    The book status is changed to accepted and all other requests are cancelled      |
-| Basic Flow |<ul><li>System displays all requests for the selected book<\li><li>User selects a request to accept<\li><li>System changes book status to accepted<\li><\ul>  |
+| Basic Flow |<ul><li>System displays all requests for the selected book<li>User selects a request to accept<li>System changes book status to accepted<\ul>  |
 | Exceptions | |
 | Notes | |
 | Related Artifacts | [US 05.01.01]() |
@@ -257,7 +257,7 @@
 | Trigger     | Owner clicks on view requests  |
 | Precondition        |   There exists requests for the selected book  |
 | Postcondition      |    The book request is declined      |
-| Basic Flow |<ul><li>System displays all requests for the selected book<\li><li>User selects a request to decline<\li><li>System cancels book request<\li><\ul>  |
+| Basic Flow |<ul><li>System displays all requests for the selected book<li>User selects a request to decline<li>System cancels book request<\ul>  |
 | Exceptions | |
 | Notes | |
 | Related Artifacts | [US 05.02.01]() |
@@ -272,7 +272,7 @@
 | Trigger     | Owner accepts my request  |
 | Precondition        |   User has requested a book   |
 | Postcondition      |   User is informed that their request is accepted |
-| Basic Flow |<ul><li>System displays notification<\li><li>User exits notification<\i><li>System cancels book request<\li><\ul>  |
+| Basic Flow |<ul><li>System displays notification<li>User exits notification<\i><li>System cancels book request<\ul>  |
 | Exceptions | User no longer exists |
 | Notes | |
 | Related Artifacts | [US 05.03.01]() |
@@ -301,7 +301,7 @@
 | Trigger     | Book owner selects hand over book |
 | Precondition        |   Book request has been accepted   |
 | Postcondition      |  Notification sent to Book borrower |
-| Basic Flow | <ul><li>System brings up scanner<li>User scans ISBN<li>System sends notification to the book borrower <\li><\ul> |
+| Basic Flow | <ul><li>System brings up scanner<li>User scans ISBN<li>System sends notification to the book borrower <\ul> |
 | Exceptions |  |
 | Notes | |
 | Related Artifacts | [US 06.01.01]() |
