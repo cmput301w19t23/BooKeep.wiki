@@ -277,6 +277,34 @@
 | Notes | |
 | Related Artifacts | [US 05.03.01]() |
 
+## 7. Returning
+### 7.1.1 Return Book by Scanning
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | ReturnBookByScanning          |
+| Participating Actors     | Book Borrower          |
+| Goal      | Return book by scanning ISBN code        |
+| Trigger     | Book Borrower clicks "Return Book" button            |
+| Precondition        |  Scanned book exists on the list of books borrowed by Book Borrower               |
+| Postcondition      | Notification sent to Book Owner             |
+| Basic Flow | <ul><li>Book Borrower clicks "Return Book" button</li><li>System opens camera</li><li>Book Borrower focuses camera onto ISBN code</li><li>System scans ISBN code and sends notification to Book Owner</li></ul>|
+| Exceptions | |
+| Notes | |
+| Related Artifacts |[US 07.01.01]() |
+
+### 7.2.1 Receive Book by Scanning
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | ReceiveBookByScanning          |
+| Participating Actors     | Book Owner          |
+| Goal      | Receive book by scanning ISBN code        |
+| Trigger     | Book Owner clicks "Receive Book" button            |
+| Precondition        |  Scanned book exists on the list of books lent by Book Owner               |
+| Postcondition      | Status of books sets to available             |
+| Basic Flow | <ul><li>Book Owner clicks the "Receive Book" button</li><li>System opens camera</li><li>Book Owner focuses camera onto ISBN code</li><li>System scans ISBN code and changes status of book to available</li></ul>|
+| Exceptions | |
+| Notes | |
+| Related Artifacts |[US 07.02.01]() |
 
 ## 8. Photographs
 ### 8.1.1. Set Photograph
