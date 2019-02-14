@@ -218,6 +218,19 @@
 | Notes | |
 | Related Artificants |[US 04.03.01]() |
 
+### 4.4.1 View Requests
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | ViewRequests          |
+| Participating Actors     | Owner          |
+| Goal      | Display list of requests on a book        |
+| Trigger     | Book Owner clicks status of book on book details page            |
+| Precondition        |  There exists requests for the book               |
+| Postcondition      | List of requests on a book displayed             |
+| Basic Flow | <ul><li>Book Owner navigates to book details page</li><li>Book owner clicks the status of the book</li><li>System displays list of requests along with the dates</li></ul>|
+| Exceptions | |
+| Notes | |
+| Related Artificants |[US 04.04.01]() |
 
 ## 5. Accepting
 ### 5.1.1 Accept Request
