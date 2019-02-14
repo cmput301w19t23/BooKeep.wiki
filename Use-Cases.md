@@ -306,7 +306,7 @@
 | Trigger     | Book Owner clicks delete photo             |
 | Precondition        | <ul><li>Logged in as an owner</li><li>Book has been uploaded and selected</li><li>There is a photo that has been uploaded for selected book</li></ul>|
 | Postcondition      | <ul><li>Picture for book has been deleted</li></ul>|
-| Basic Flow | <ul><li>Owner clicks on a book<\li><li>System brings up book information<\li><li>Owner clicks on a picture<\li><li>System brings up picture and interface for the picture</li><li>Owner presses "Delete" button</li><li>System deletes the picture</li></ul> |
+| Basic Flow | <ul><li>Owner clicks on a book</li><li>System brings up book information</li><li>Owner clicks on a picture</li><li>System brings up picture and interface for the picture</li><li>Owner presses "Delete" button</li><li>System deletes the picture</li></ul> |
 | Exceptions | |
 | Notes | |
 | Related Artifacts | |
@@ -324,7 +324,7 @@
 | Trigger     | Book Borrower clicks photo             |
 | Precondition        | <ul><li>Logged in as a borrower</li><li>Book has been selected</li><li>There is a photo that has been uploaded for selected book</li></ul>|
 | Postcondition      | <ul><li>Picture has been viewed</li></ul>|
-| Basic Flow | <ul><li>User clicks on a book<\li><li>System brings up book information<\li><li>User clicks on a picture<\li><li>System brings up picture</li></ul> |
+| Basic Flow | <ul><li>User clicks on a book<\li><li>System brings up book information</li><li>User clicks on a picture</li><li>System brings up picture</li></ul> |
 | Exceptions | |
 | Notes | |
 | Related Artifacts | |
