@@ -2,7 +2,7 @@
 ### 1.1.1. Add Book
 | **Ttitle** | **Description** |
 |-----------------|:-------------|
-| Name     | Add Book          |
+| Name     | AddBook          |
 | Participating Actors     | Book Owner          |
 | Goal      | To add a new book to Book Owner's list of books         |
 | Trigger     | Book Owner clicks the "Add Book" button             |
@@ -16,7 +16,7 @@
 ### 1.2.1. Scan Book
 | **Ttitle** | **Description** |
 |-----------------|:-------------|
-| Name     |  Scan Book         |
+| Name     |  ScanBook         |
 | Participating Actors     | Book Owner          |
 | Goal      | To get the description of the book by scanning the barcode         |
 | Trigger     | Book Owner clicks the "Scan Book" button             |
@@ -26,3 +26,17 @@
 | Exceptions | |
 | Notes | |
 | Related Artifacts |[US 01.02.01]() |
+
+### 1.3.1. Set Book Status
+| **Ttitle** | **Description** |
+|-----------------|:-------------|
+| Name     | SetBookStatus          |
+| Participating Actors     | Book Owner or Book Borrower         |
+| Goal      | Sets appropriate status for book         |
+| Trigger     |  <ul><li>Book Owner adds new book to list</li><li>Book gets requested</li><li>Book Owner accepts request</li><li>Book is borrowed by Book Borrower</li></ul>            |
+| Precondition        |  Book is added to list by Book Owner             |
+| Postcondition      |  Book has correct status            |
+| Basic Flow | System sets book status to available, requested, accepted or borrowed |
+| Exceptions | |
+| Notes | |
+| Related Artifacts |[US 01.03.01]() |
