@@ -250,19 +250,7 @@
 | Notes | |
 | Related Artifacts | [US 05.03.01]() |
 
-### 5.4.1 View accepted Requests
-| **Title** | **Description** |
-|-----------------|:-------------|
-| Name     | Request Notification   |
-| Participating Actors     | Book Requester |
-| Goal      | Be informed when request is accepted |
-| Trigger     | Owner accepts my request  |
-| Precondition        |   User has requested a book   |
-| Postcondition      |   User is informed that their request is accepted |
-| Basic Flow |<ul><li>System displays notification<\li><li>User exits notification<\i><li>System cancels book request<\li><\ul>  |
-| Exceptions | User no longer exists |
-| Notes | |
-| Related Artifacts | [US 05.03.01]() |
+
 ## 9. Location
 ### 9.1.1. Set Location
 | **Ttitle** | **Description** |
