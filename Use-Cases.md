@@ -276,6 +276,65 @@
 | Exceptions | User no longer exists |
 | Notes | |
 | Related Artifacts | [US 05.03.01]() |
+### 5.4.1 View Accepted Requests
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | View Accepted Requests   |
+| Participating Actors     | User |
+| Goal      | View list of borrowed books, each book showing it's description and owner username |
+| Trigger     | User selects view accepted requests |
+| Precondition        |   User has book requests that have been accepted   |
+| Postcondition      |  List of borrowed books and information is shown |
+| Basic Flow |System displays accepted borrow requests and the book information |
+| Exceptions | User has no accepted borrow requests |
+| Notes | |
+| Related Artifacts | [US 05.04.01]() |
+
+
+## 6. Borrowing
+### 6.1.1 Hand Book Over
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | Hand Book Over   |
+| Participating Actors     | Book owner, Book borrower |
+| Goal      | Book status is changed to borrowed |
+| Trigger     | Book owner selects hand over book |
+| Precondition        |   Book request has been accepted   |
+| Postcondition      |  Notification sent to Book borrower |
+| Basic Flow | <ul><li>System brings up scanner<li>User scans ISBN<li>System sends notification to the book borrower <\li><\ul> |
+| Exceptions |  |
+| Notes | |
+| Related Artifacts | [US 06.01.01]() |
+
+
+### 6.2.1 Receive Book
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | Receive Book  |
+| Participating Actors     | Book borrower |
+| Goal      | Book status is changed to confirmed borrowed |
+| Trigger     | Book borrower selects Receive book |
+| Precondition        |   Notification received from book owner  |
+| Postcondition      |  Book status is set to borrowed |
+| Basic Flow | <ul><li>System brings up scanner<li>User scans ISBN<li>System sets book status as borrowed<\ul> |
+| Exceptions |  |
+| Notes | |
+| Related Artifacts | [US 06.02.01]() |
+
+
+### 6.3.1 View Borrowed Books
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | View Borrowed Books |
+| Participating Actors     | Book borrower |
+| Goal      | View List of borrowed books, showing title, description and owner username |
+| Trigger     | Book borrower selects view borrowed |
+| Precondition        |   Borrower has borrowed books  |
+| Postcondition      |  List of books borrowed is displayed |
+| Basic Flow | System displays a list of books borrowed and their description/owner |
+| Exceptions |  |
+| Notes | |
+| Related Artifacts | [US 06.03.01]() |
 
 ## 7. Returning
 ### 7.1.1 Return Book by Scanning
