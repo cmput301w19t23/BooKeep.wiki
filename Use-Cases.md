@@ -12,6 +12,7 @@
 | Exceptions | |
 | Notes | |
 | Related Artifacts |[US 01.01.01]() |
+| Value | 2 |
 
 ### 1.2.1. Scan Book
 | **Ttitle** | **Description** |
@@ -26,6 +27,7 @@
 | Exceptions | |
 | Notes | |
 | Related Artifacts |[US 01.02.01]() |
+| Value | 5 |
 
 ### 1.3.1. Set Book Status
 | **Ttitle** | **Description** |
@@ -40,6 +42,7 @@
 | Exceptions | |
 | Notes | |
 | Related Artifacts |[US 01.03.01]() |
+| Value | 1 |
 
 ### 1.4.1. View List of Books Owned
 | **Ttitle** | **Description** |
@@ -54,6 +57,7 @@
 | Exceptions | |
 | Notes | |
 | Related Artifacts |[US 01.04.01]() |
+| Value | 2 |
 
 ### 1.5.1. View List of Books Owned Filtered By Status
 | **Ttitle** | **Description** |
@@ -68,6 +72,7 @@
 | Exceptions | |
 | Notes | |
 | Related Artifacts |[US 01.05.01]() |
+| Value | 3 |
 
 ### 1.6.1. View and Edit Book Details
 | **Ttitle** | **Description** |
@@ -82,6 +87,7 @@
 | Exceptions | |
 | Notes | |
 | Related Artifacts |[US 01.06.01]() |
+| Value | 2 | 
 
 ### 1.7.1. Delete Book
 | **Ttitle** | **Description** |
@@ -96,6 +102,7 @@
 | Exceptions | |
 | Notes | |
 | Related Artifacts |[US 01.07.01]() |
+| Value | 2 |
 
 ## 2. User Profile
 ### 2.1.1. Create profile
@@ -111,6 +118,7 @@
 | Exceptions |<ul><li>Entered username is not unique<li>User leaves username field empty<li>user leaves contact information empty| |
 | Notes | |
 | Related Artifacts | [US 02.01.01]() |
+| Value | 5 |
 
 
 
@@ -127,6 +135,7 @@
 | Exceptions |<ul><li>User leaves contact information blank |
 | Notes | |
 | Related Artifacts | [US 02.02.01]() |
+| Value | 3 |
 
 
 
@@ -143,6 +152,7 @@
 | Exceptions |<ul><li>User leaves search blank<li> Entered username doesn't match any users |
 | Notes | |
 | Related Artifacts | [US 02.03.01]() |
+| Value | 2 |
 
 
 
