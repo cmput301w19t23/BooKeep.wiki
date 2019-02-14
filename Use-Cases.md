@@ -288,7 +288,7 @@
 | Trigger     | Book Owner clicks attach photo             |
 | Precondition        | <ul><li>Logged in as an owner</li><li>Book has been uploaded</li></ul>|
 | Postcondition      | <ul><li>Picture for book has been uploaded</li></ul>|
-| Basic Flow | <ul><li>Owner clicks on a book<\li><li>System brings up book information<\li><li>Owner clicks "Upload Picture" button<\li><li>System brings up interface for uploading a picture</li><li>Owner inputs a picture to upload</li><li>Owner presses "Set Picture" button</li><li>System sets the picture uploaded as the books picture</li></ul> |
+| Basic Flow | <ul><li>Owner clicks on a book</li><li>System brings up book information</li><li>Owner clicks "Upload Picture" button</li><li>System brings up interface for uploading a picture</li><li>Owner inputs a picture to upload</li><li>Owner presses "Set Picture" button</li><li>System sets the picture uploaded as the books picture</li></ul> |
 | Exceptions | <ul><li>Invalid file type</li></ul>|
 | Notes | |
 | Related Artifacts | |
@@ -315,7 +315,7 @@
 
 
 ## 8. Photographs
-### 8.2.1. View Photograph
+### 8.3.1. View Photograph
 | **Title** | **Description** |
 |-----------------|:-------------|
 | Name     | View Photograph          |
@@ -324,7 +324,7 @@
 | Trigger     | Book Borrower clicks photo             |
 | Precondition        | <ul><li>Logged in as a borrower</li><li>Book has been selected</li><li>There is a photo that has been uploaded for selected book</li></ul>|
 | Postcondition      | <ul><li>Picture has been viewed</li></ul>|
-| Basic Flow | <ul><li>User clicks on a book<\li><li>System brings up book information</li><li>User clicks on a picture</li><li>System brings up picture</li></ul> |
+| Basic Flow | <ul><li>User clicks on a book</li><li>System brings up book information</li><li>User clicks on a picture</li><li>System brings up picture</li></ul> |
 | Exceptions | |
 | Notes | |
 | Related Artifacts | |
