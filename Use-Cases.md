@@ -12,3 +12,17 @@
 | Exceptions | |
 | Notes | |
 | Related Artifacts |[US 01.01.01]() |
+
+### 1.2.1. Scan Book
+| **Ttitle** | **Description** |
+|-----------------|:-------------|
+| Name     |  Scan Book         |
+| Participating Actors     | Book Owner          |
+| Goal      | To get the description of the book by scanning the barcode         |
+| Trigger     | Book Owner clicks the "Scan Book" button             |
+| Precondition        |  Book Owner is on the "Add Book" page             |
+| Postcondition      |  The book description gets filled up automatically            |
+| Basic Flow | <ul><li>System opens camera and waits for a barcode to appear</li><li>Book owner points camera at the books barcode</li><li>System captures barcode and auto-fills the book description form</li></ul>|
+| Exceptions | |
+| Notes | |
+| Related Artifacts |[US 01.02.01]() |
