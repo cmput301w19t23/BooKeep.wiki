@@ -40,3 +40,17 @@
 | Exceptions | |
 | Notes | |
 | Related Artifacts |[US 01.03.01]() |
+
+### 1.4.1. View List of Books Owned
+| **Ttitle** | **Description** |
+|-----------------|:-------------|
+| Name     | ViewListOfBooksOwned          |
+| Participating Actors     | Book Owner          |
+| Goal      | To display a list of all books owned         |
+| Trigger     | Book owner navigates to book list page             |
+| Precondition        |  Book Owner's list of books is non empty             |
+| Postcondition      |  The title and status of each book owned by Book Owner is shown            |
+| Basic Flow | <ul><li>Book owner navigates to book list page</li><li>List of books owned is shown</li></ul>|
+| Exceptions | |
+| Notes | |
+| Related Artifacts |[US 01.04.01]() |
