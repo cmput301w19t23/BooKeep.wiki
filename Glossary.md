@@ -8,3 +8,14 @@ Here you can find the definitions of the terminology used in BooKeep.
 | User | Any user of the app, whether a book borrower, lender, or both |
 | Lender | A user of the app who lends books out to others |
 | Borrower | A user of the app who borrows books from others |
+| Book Status | The status of a book (see requested, accepted, available, borrowed)|
+| Requested | A user has requested to borrow a book |
+| Available | A book is available to be requested |
+| Accepted | The Lender has accepted a book request |
+| Borrowed | The book has been borrowed to a lender |
+| Book Description | The title, author, and ISBN of a book |
+| Username | The unique name associated with a user of the app |
+| Profile | All information associated with a user of the app |
+| Owner | The owner of a physical book |
+
+
