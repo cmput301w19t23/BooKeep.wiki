@@ -467,3 +467,50 @@
 | Notes | |
 | Related Artifacts | |
 | Value | 5 |
+
+
+## 10. Rating
+### 10.1.1. Rate Borrower
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | Rate Borrower          |
+| Participating Actors     | Book Owner          |
+| Goal      | Rate borrower on a scale         |
+| Trigger     | Click on rating            |
+| Precondition        | Borrower has borrowed from owner               |
+| Postcondition      | Updated borrower rating              |
+| Basic Flow | <ul><li>Owner rates Borrower</li><li>Borrower rating updated on their profile</li></ul>|
+| Exceptions | |
+| Notes | |
+| Related Artificants |[US 10.01.01]() |
+| Value | |
+
+### 10.2.1. Rate Owner
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | Rate Owner          |
+| Participating Actors     | Borrower          |
+| Goal      | Rate owner on a scale         |
+| Trigger     | Click on rating            |
+| Precondition        | Borrower has borrowed from owner               |
+| Postcondition      | Updated owner rating              |
+| Basic Flow | <ul><li>Borrower rates owner</li><li>Owner rating updated on their profile</li></ul>|
+| Exceptions | |
+| Notes | |
+| Related Artificants |[US 10.02.01]() |
+| Value | |
+
+### 10.3.1. List of Best Owners 
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | List of Best Lenders          |
+| Participating Actors     | User          |
+| Goal      | Display list of owners by rating        |
+| Trigger     | Click on filter by rating            |
+| Precondition        |                |
+| Postcondition      | List is displayed organized in descending order of ratings              |
+| Basic Flow | <ul><li>User filters owners by rating</li><li>System displays reorganized list of owners</li></ul>|
+| Exceptions | |
+| Notes | |
+| Related Artificants |[US 10.03.01]() |
+| Value | |
