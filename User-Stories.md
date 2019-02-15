@@ -140,3 +140,8 @@ As an borrower I want to be able to rate the lender I borrowed from.
 ### US 10.03.01
 
 As borrower I want to view an ordered list of highest rated owners to choose from.
+
+### US 10.04.01
+
+As an owner I want to view my request list in order of borrower rating.
+
