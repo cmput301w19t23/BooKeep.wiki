@@ -17,5 +17,6 @@ Here you can find the definitions of the terminology used in BooKeep.
 | Username | The unique name associated with a user of the app |
 | Profile | All information associated with a user of the app |
 | Owner | The owner of a physical book |
+| Rating | The numerical (0-5) star rating given by other users to a lender or borrower |
 
 
