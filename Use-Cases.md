@@ -514,3 +514,18 @@
 | Notes | |
 | Related Artificants |[US 10.03.01]() |
 | Value | 2 |
+
+### 10.4.1. List of Best Borrowers 
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | List of Best Borrowers          |
+| Participating Actors     | Book Owner          |
+| Goal      | Display requests list in order of highest rated borrowers        |
+| Trigger     |            |
+| Precondition        | Books have been requested from the owner               |
+| Postcondition      | Request list is ordered              |
+| Basic Flow | <ul><li>Owner opens requests list</li><li>System displays descending order list of highest rated borrowers</li></ul>|
+| Exceptions | |
+| Notes | |
+| Related Artificants |[US 10.04.01]() |
+| Value | 2 |
