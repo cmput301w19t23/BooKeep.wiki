@@ -170,6 +170,7 @@
 | Exceptions | |
 | Notes | |
 | Related Artificants |[US 03.01.01]() |
+| Value | 5 |
 
 ### 3.2.1. Search Available
 | **Title** | **Description** |
@@ -184,6 +185,7 @@
 | Exceptions | |
 | Notes | |
 | Related Artificants |[US 03.02.01]() |
+| Value | 2 |
 
 ## 4. Requesting
 ### 4.1.1 Request Book
@@ -199,6 +201,7 @@
 | Exceptions | |
 | Notes | |
 | Related Artificants |[US 04.01.01]() |
+| Value | 2 |
 
 ### 4.2.1 View Requested
 | **Title** | **Description** |
@@ -213,6 +216,7 @@
 | Exceptions | |
 | Notes | |
 | Related Artificants |[US 04.02.01]() |
+| Value | 1 |
 
 ### 4.3.1 Book Request Notification
 | **Title** | **Description** |
@@ -227,6 +231,7 @@
 | Exceptions | |
 | Notes | |
 | Related Artificants |[US 04.03.01]() |
+| Value | 3 |
 
 ### 4.4.1 View Requests
 | **Title** | **Description** |
@@ -241,6 +246,7 @@
 | Exceptions | |
 | Notes | |
 | Related Artificants |[US 04.04.01]() |
+| Value | 2 |
 
 ## 5. Accepting
 ### 5.1.1 Accept Request
@@ -256,6 +262,7 @@
 | Exceptions | |
 | Notes | |
 | Related Artifacts | [US 05.01.01]() |
+| Value | 5 |
 
 
 ### 5.2.1 Decline Request
@@ -271,6 +278,7 @@
 | Exceptions | |
 | Notes | |
 | Related Artifacts | [US 05.02.01]() |
+| Value | 3 |
 
 
 ### 5.3.1 Request Notification
@@ -286,6 +294,8 @@
 | Exceptions | User no longer exists |
 | Notes | |
 | Related Artifacts | [US 05.03.01]() |
+| Value | 3 |
+
 ### 5.4.1 View Accepted Requests
 | **Title** | **Description** |
 |-----------------|:-------------|
@@ -299,6 +309,7 @@
 | Exceptions | User has no accepted borrow requests |
 | Notes | |
 | Related Artifacts | [US 05.04.01]() |
+| Value | 2 |
 
 
 ## 6. Borrowing
@@ -311,10 +322,11 @@
 | Trigger     | Book owner selects hand over book |
 | Precondition        |   Book request has been accepted   |
 | Postcondition      |  Notification sent to Book borrower |
-| Basic Flow | <ul><li>System brings up scanner<li>User scans ISBN<li>System sends notification to the book borrower  |
+| Basic Flow | <ul><li>System brings up scanner<li>User scans ISBN<li>System sends notification to the book borrower |
 | Exceptions |  |
 | Notes | |
 | Related Artifacts | [US 06.01.01]() |
+| Value | 5 |
 
 
 ### 6.2.1 Receive Book
@@ -330,6 +342,7 @@
 | Exceptions |  |
 | Notes | |
 | Related Artifacts | [US 06.02.01]() |
+| Value | 3 |
 
 
 ### 6.3.1 View Borrowed Books
@@ -345,6 +358,7 @@
 | Exceptions |  |
 | Notes | |
 | Related Artifacts | [US 06.03.01]() |
+| Value | 2 |
 
 ## 7. Returning
 ### 7.1.1 Return Book by Scanning
@@ -360,6 +374,7 @@
 | Exceptions | |
 | Notes | |
 | Related Artifacts |[US 07.01.01]() |
+| Value | 5 |
 
 ### 7.2.1 Receive Book by Scanning
 | **Title** | **Description** |
@@ -374,6 +389,7 @@
 | Exceptions | |
 | Notes | |
 | Related Artifacts |[US 07.02.01]() |
+| Value | 3 |
 
 ## 8. Photographs
 ### 8.1.1. Set Photograph
@@ -389,6 +405,7 @@
 | Exceptions | <ul><li>Invalid file type</li></ul>|
 | Notes | |
 | Related Artifacts | |
+| Value | 5 |
 
 ### 8.2.1. Delete Photograph
 | **Title** | **Description** |
@@ -403,6 +420,7 @@
 | Exceptions | |
 | Notes | |
 | Related Artifacts | |
+| Value | 3 |
 
 ### 8.3.1. View Photograph
 | **Title** | **Description** |
@@ -417,6 +435,7 @@
 | Exceptions | |
 | Notes | |
 | Related Artifacts | |
+| Value | 2 |
 
 ## 9. Location
 ### 9.1.1. Set Location
@@ -427,11 +446,12 @@
 | Goal      | To specify a geo location for a borrower to get the book         |
 | Trigger     | Book Owner clicks the "Set Location" button             |
 | Precondition        | <ul><li>Logged in as the owner of the specific book</li><li>There is an accepted borrower for a specific book</li></ul> |
-| Postcondition      | <ul><li>A valid geolgical location has been inputted</li><li>Owner hits the "Send Location" button</li></ul>|
+| Postcondition      | <ul><li>A valid geological location has been inputted</li><li>Owner hits the "Send Location" button</li></ul>|
 | Basic Flow | <ul><li>Owner clicks on a book with an accepted borrower</li><li>System brings up book information</li><li>Owner clicks "Set Location" button</li><li>System brings up a location interface where geological location can be inputted</li><li>Owner inputs a location</li><li>Owner presses the "Send Location" button</li><li>System has location inputted so a user can easily look it up</li></ul> |
 | Exceptions | <ul><li>Invalid Location</li><li>No accepted borrower</li></ul>|
 | Notes | Must be able to input proper geological coordinates|
 | Related Artifacts | |
+| Value | 5 |
 
 ### 9.2.1. Get Location
 | **Title** | **Description** |
@@ -446,3 +466,4 @@
 | Exceptions | <ul><li>No Location</li><li>Not accepted</li></ul>|
 | Notes | |
 | Related Artifacts | |
+| Value | 5 |
