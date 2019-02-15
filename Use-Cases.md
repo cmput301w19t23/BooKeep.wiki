@@ -1,6 +1,6 @@
 ## 1. Books
 ### 1.1.1. Add Book
-| **Ttitle** | **Description** |
+| **Title** | **Description** |
 |-----------------|:-------------|
 | Name     | AddBook          |
 | Participating Actors     | Book Owner          |
@@ -15,7 +15,7 @@
 | Value | 2 |
 
 ### 1.2.1. Scan Book
-| **Ttitle** | **Description** |
+| **Title** | **Description** |
 |-----------------|:-------------|
 | Name     |  ScanBook         |
 | Participating Actors     | Book Owner          |
@@ -30,7 +30,7 @@
 | Value | 5 |
 
 ### 1.3.1. Set Book Status
-| **Ttitle** | **Description** |
+| **Title** | **Description** |
 |-----------------|:-------------|
 | Name     | SetBookStatus          |
 | Participating Actors     | Book Owner or Book Borrower         |
@@ -45,7 +45,7 @@
 | Value | 1 |
 
 ### 1.4.1. View List of Books Owned
-| **Ttitle** | **Description** |
+| **Title** | **Description** |
 |-----------------|:-------------|
 | Name     | ViewListOfBooksOwned          |
 | Participating Actors     | Book Owner          |
@@ -60,7 +60,7 @@
 | Value | 2 |
 
 ### 1.5.1. View List of Books Owned Filtered By Status
-| **Ttitle** | **Description** |
+| **Title** | **Description** |
 |-----------------|:-------------|
 | Name     | ViewListOfBooksOwnedFilteredByStatus          |
 | Participating Actors     | Book Owner          |
@@ -75,7 +75,7 @@
 | Value | 3 |
 
 ### 1.6.1. View and Edit Book Details
-| **Ttitle** | **Description** |
+| **Title** | **Description** |
 |-----------------|:-------------|
 | Name     | View and Edit Book Details         |
 | Participating Actors     | Book Owner          |
@@ -90,7 +90,7 @@
 | Value | 2 | 
 
 ### 1.7.1. Delete Book
-| **Ttitle** | **Description** |
+| **Title** | **Description** |
 |-----------------|:-------------|
 | Name     | DeleteBook          |
 | Participating Actors     | Book Owner          |
@@ -160,7 +160,7 @@
 ### 3.1.1. Search Keywords
 | **Title** | **Description** |
 |-----------------|:-------------|
-| Name     | Search Keywords          |
+| Name     | searchKeywords          |
 | Participating Actors     | Borrower          |
 | Goal      | To search for available books using all keywords input         |
 | Trigger     | Borrower clicks "Search" button            |
@@ -175,7 +175,7 @@
 ### 3.2.1. Search Available
 | **Title** | **Description** |
 |-----------------|:-------------|
-| Name     | Search Available          |
+| Name     | searchAvailable          |
 | Participating Actors     | Borrower          |
 | Goal      | To search for available books         |
 | Trigger     | <ul><li>Borrower selects "available" filter</li><li>Borrower clicks "search" button            |
@@ -395,7 +395,7 @@
 ### 8.1.1. Set Photograph
 | **Title** | **Description** |
 |-----------------|:-------------|
-| Name     | Set Photograph          |
+| Name     | setPhotograph          |
 | Participating Actors     | Book Owner          |
 | Goal      | Attach a photograph to a book         |
 | Trigger     | Book Owner clicks attach photo             |
@@ -410,7 +410,7 @@
 ### 8.2.1. Delete Photograph
 | **Title** | **Description** |
 |-----------------|:-------------|
-| Name     | Delete Photograph          |
+| Name     | deletePhotograph          |
 | Participating Actors     | Book Owner          |
 | Goal      | Delete a photograph of a book         |
 | Trigger     | Book Owner clicks delete photo             |
