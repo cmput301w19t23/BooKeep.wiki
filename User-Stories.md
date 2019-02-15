@@ -1,5 +1,5 @@
 ## Books
-<h1 id = "1.1.1">### US 01.01.01</h1>
+<h1 id = "1.1.1"> US 01.01.01</h1>
 
 As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).
 
