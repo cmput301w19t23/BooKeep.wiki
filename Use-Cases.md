@@ -11,7 +11,7 @@
 | Basic Flow | <ul><li>System prompts Book Owner to enter title, author, description and ISBN for the book</li><li>Book owner enters a title, author, description and ISBN for the book/ Book owner scans barcode</li><li>System adds new book to Book Owner's list of books</li></ul>|
 | Exceptions | |
 | Notes | |
-| Related Artifacts |<a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#1.1.1"></a> |
+| Related Artifacts |<a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#1.1.1">[US 01.02.01]()</a> |
 | Value | 2 |
 
 ### 1.2.1. Scan Book
