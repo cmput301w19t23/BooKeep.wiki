@@ -128,6 +128,7 @@ As an owner, I want to specify a geo location on a map of where to receive a boo
 
 As a borrower, I want to view the geo location of where to receive a book I will be borrowing.
 
+## Ratings
 ### US 10.01.01
 
 As an owner I want to be able to rate a borrower of my book.
