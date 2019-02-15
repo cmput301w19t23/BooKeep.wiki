@@ -483,7 +483,7 @@
 | Exceptions | |
 | Notes | |
 | Related Artificants |[US 10.01.01]() |
-| Value | |
+| Value | 2 |
 
 ### 10.2.1. Rate Owner
 | **Title** | **Description** |
@@ -498,7 +498,7 @@
 | Exceptions | |
 | Notes | |
 | Related Artificants |[US 10.02.01]() |
-| Value | |
+| Value | 2 |
 
 ### 10.3.1. List of Best Owners 
 | **Title** | **Description** |
@@ -513,4 +513,4 @@
 | Exceptions | |
 | Notes | |
 | Related Artificants |[US 10.03.01]() |
-| Value | |
+| Value | 2 |
