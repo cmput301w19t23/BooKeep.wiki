@@ -26,7 +26,7 @@
 | Basic Flow | <ul><li>System opens camera and waits for a barcode to appear</li><li>Book owner points camera at the books barcode</li><li>System captures barcode and auto-fills the book description form</li></ul>|
 | Exceptions | |
 | Notes | |
-| Related Artifacts |[US 01.02.01]() |
+| Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#1.2.1">US 01.02.01</a> |
 | Value | 5 |
 
 ### 1.3.1. Set Book Status
@@ -41,7 +41,7 @@
 | Basic Flow | System sets book status to available, requested, accepted or borrowed |
 | Exceptions | |
 | Notes | |
-| Related Artifacts |[US 01.03.01]() |
+| Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#1.3.1">US 01.03.01</a> |
 | Value | 1 |
 
 ### 1.4.1. View List of Books Owned
@@ -56,7 +56,7 @@
 | Basic Flow | <ul><li>Book owner navigates to book list page</li><li>List of books owned is shown</li></ul>|
 | Exceptions | |
 | Notes | |
-| Related Artifacts |[US 01.04.01]() |
+| Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#1.4.1">US 01.04.01</a> |
 | Value | 2 |
 
 ### 1.5.1. View List of Books Owned Filtered By Status
@@ -71,7 +71,7 @@
 | Basic Flow | <ul><li>Book owner sets list filter to particular status</li><li>List of books with particular status is displayed</li></ul>|
 | Exceptions | |
 | Notes | |
-| Related Artifacts |[US 01.05.01]() |
+| Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#1.5.1">US 01.05.01</a> |
 | Value | 3 |
 
 ### 1.6.1. View and Edit Book Details
@@ -86,7 +86,7 @@
 | Basic Flow | <ul><li>Book Owner clicks on book list item</li><li>System displays book details</li><li>Book owner clicks "Edit" button</li><li>System prompts book owner to edit details of book</li><li>Book Owner clicks save</li><li>System displays updated book details</li></ul>|
 | Exceptions | |
 | Notes | |
-| Related Artifacts |[US 01.06.01]() |
+| Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#1.6.1">US 01.06.01</a> |
 | Value | 2 | 
 
 ### 1.7.1. Delete Book
@@ -101,7 +101,7 @@
 | Basic Flow | <ul><li>Book owner navigates to book details screen</li><li>Book owner clicks the delete button</li><li>Book is deleted and system returns to book list screen</li></ul>|
 | Exceptions | |
 | Notes | |
-| Related Artifacts |[US 01.07.01]() |
+| Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#1.7.1">US 01.07.01</a> |
 | Value | 2 |
 
 ## 2. User Profile
@@ -117,7 +117,7 @@
 | Basic Flow | <ul><li>System Prompts new user for unique username<li>User enters a unique username<li>System prompts for contact information<li>User enters contact information<li>System creates a new user and signs them in|
 | Exceptions |<ul><li>Entered username is not unique<li>User leaves username field empty<li>user leaves contact information empty| |
 | Notes | |
-| Related Artifacts | [US 02.01.01]() |
+| Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#2.1.1">US 02.01.01</a> |
 | Value | 5 |
 
 
@@ -134,7 +134,7 @@
 | Basic Flow |<ul><li>System prompts for updated contact information<li>User enters contact information<li>System updates information and returns to userpage |
 | Exceptions |<ul><li>User leaves contact information blank |
 | Notes | |
-| Related Artifacts | [US 02.02.01]() |
+| Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#2.2.1">US 02.02.01</a> |
 | Value | 3 |
 
 
@@ -151,7 +151,7 @@
 | Basic Flow |<ul><li>System prompts for searchable username<li>User enters username<li>System prompts for selection from similar username<li> User selects profile<li>System displays searched profile |
 | Exceptions |<ul><li>User leaves search blank<li> Entered username doesn't match any users |
 | Notes | |
-| Related Artifacts | [US 02.03.01]() |
+| Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#2.3.1">US 02.03.01</a> |
 | Value | 2 |
 
 
@@ -169,7 +169,7 @@
 | Basic Flow | <ul><li>Borrower inputs keywords into search bar</li><li>System displays list of books matching all keywords</li></ul>|
 | Exceptions | |
 | Notes | |
-| Related Artificants |[US 03.01.01]() |
+| Related Artificants | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#3.1.1">US 03.01.01</a> |
 | Value | 5 |
 
 ### 3.2.1. Search Available
@@ -184,7 +184,7 @@
 | Basic Flow | <ul><li>Borrower selects "available" filter</li><li>Borrower clicks "search"</li><li>System displays list of all available books</li></ul>|
 | Exceptions | |
 | Notes | |
-| Related Artificants |[US 03.02.01]() |
+| Related Artificants | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#3.2.1">US 03.02.01</a> |
 | Value | 2 |
 
 ## 4. Requesting
@@ -200,7 +200,7 @@
 | Basic Flow | <ul><li>Borrower requests available book</li><li>Book status changes to "Requested"</li></ul>|
 | Exceptions | |
 | Notes | |
-| Related Artificants |[US 04.01.01]() |
+| Related Artificants | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#4.1.1">US 04.01.01</a> |
 | Value | 2 |
 
 ### 4.2.1 View Requested
@@ -215,7 +215,7 @@
 | Basic Flow | <ul><li>Borrower selects "Requested List"</li><li>System displays list of requested books</li></ul>|
 | Exceptions | |
 | Notes | |
-| Related Artificants |[US 04.02.01]() |
+| Related Artificants | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#4.2.1">US 04.02.01</a> |
 | Value | 1 |
 
 ### 4.3.1 Book Request Notification
@@ -230,7 +230,7 @@
 | Basic Flow | <ul><li>Someone requests book owned by Book Owner</li><li>System displays notification of book request to Book Owner</li></ul>|
 | Exceptions | |
 | Notes | |
-| Related Artificants |[US 04.03.01]() |
+| Related Artificants | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#4.3.1">US 04.03.01</a> |
 | Value | 3 |
 
 ### 4.4.1 View Requests
@@ -245,7 +245,7 @@
 | Basic Flow | <ul><li>Book Owner navigates to book details page</li><li>Book owner clicks the status of the book</li><li>System displays list of requests along with the dates</li></ul>|
 | Exceptions | |
 | Notes | |
-| Related Artificants |[US 04.04.01]() |
+| Related Artificants | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#4.4.1">US 04.04.01</a> |
 | Value | 2 |
 
 ## 5. Accepting
@@ -261,7 +261,7 @@
 | Basic Flow |<ul><li>System displays all requests for the selected book<li>User selects a request to accept<li>System changes book status to accepted  |
 | Exceptions | |
 | Notes | |
-| Related Artifacts | [US 05.01.01]() |
+| Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#5.1.1">US 05.01.01</a> |
 | Value | 5 |
 
 
@@ -277,7 +277,7 @@
 | Basic Flow |<ul><li>System displays all requests for the selected book<li>User selects a request to decline<li>System cancels book request  |
 | Exceptions | |
 | Notes | |
-| Related Artifacts | [US 05.02.01]() |
+| Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#5.2.1">US 05.02.01</a> |
 | Value | 3 |
 
 
@@ -293,7 +293,7 @@
 | Basic Flow |<ul><li>System displays notification<li>User exits notification<\i><li>System cancels book request  |
 | Exceptions | User no longer exists |
 | Notes | |
-| Related Artifacts | [US 05.03.01]() |
+| Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#5.3.1">US 05.03.01</a> |
 | Value | 3 |
 
 ### 5.4.1 View Accepted Requests
@@ -308,7 +308,7 @@
 | Basic Flow |System displays accepted borrow requests and the book information |
 | Exceptions | User has no accepted borrow requests |
 | Notes | |
-| Related Artifacts | [US 05.04.01]() |
+| Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#5.4.1">US 05.04.01</a> |
 | Value | 2 |
 
 
@@ -325,7 +325,7 @@
 | Basic Flow | <ul><li>System brings up scanner<li>User scans ISBN<li>System sends notification to the book borrower |
 | Exceptions |  |
 | Notes | |
-| Related Artifacts | [US 06.01.01]() |
+| Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#6.1.1">US 06.01.01</a> |
 | Value | 5 |
 
 
@@ -341,7 +341,7 @@
 | Basic Flow | <ul><li>System brings up scanner<li>User scans ISBN<li>System sets book status as borrowed |
 | Exceptions |  |
 | Notes | |
-| Related Artifacts | [US 06.02.01]() |
+| Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#6.2.1">US 06.02.01</a> |
 | Value | 3 |
 
 
@@ -357,7 +357,7 @@
 | Basic Flow | System displays a list of books borrowed and their description/owner |
 | Exceptions |  |
 | Notes | |
-| Related Artifacts | [US 06.03.01]() |
+| Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#6.3.1">US 06.03.01</a> |
 | Value | 2 |
 
 ## 7. Returning
@@ -373,7 +373,7 @@
 | Basic Flow | <ul><li>Book Borrower clicks "Return Book" button</li><li>System opens camera</li><li>Book Borrower focuses camera onto ISBN code</li><li>System scans ISBN code and sends notification to Book Owner</li></ul>|
 | Exceptions | |
 | Notes | |
-| Related Artifacts |[US 07.01.01]() |
+| Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#7.1.1">US 07.01.01</a> |
 | Value | 5 |
 
 ### 7.2.1 Receive Book by Scanning
@@ -388,7 +388,7 @@
 | Basic Flow | <ul><li>Book Owner clicks the "Receive Book" button</li><li>System opens camera</li><li>Book Owner focuses camera onto ISBN code</li><li>System scans ISBN code and changes status of book to available</li></ul>|
 | Exceptions | |
 | Notes | |
-| Related Artifacts |[US 07.02.01]() |
+| Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#7.2.1">US 07.02.01</a> |
 | Value | 3 |
 
 ## 8. Photographs
@@ -404,7 +404,7 @@
 | Basic Flow | <ul><li>Owner clicks on a book</li><li>System brings up book information</li><li>Owner clicks "Upload Picture" button</li><li>System brings up interface for uploading a picture</li><li>Owner inputs a picture to upload</li><li>Owner presses "Set Picture" button</li><li>System sets the picture uploaded as the books picture</li></ul> |
 | Exceptions | <ul><li>Invalid file type</li></ul>|
 | Notes | |
-| Related Artifacts | |
+| Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#8.1.1">US 08.01.01</a> |
 | Value | 5 |
 
 ### 8.2.1. Delete Photograph
@@ -419,7 +419,7 @@
 | Basic Flow | <ul><li>Owner clicks on a book</li><li>System brings up book information</li><li>Owner clicks on a picture</li><li>System brings up picture and interface for the picture</li><li>Owner presses "Delete" button</li><li>System deletes the picture</li></ul> |
 | Exceptions | |
 | Notes | |
-| Related Artifacts | |
+| Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#8.2.1">US 08.02.01</a> |
 | Value | 3 |
 
 ### 8.3.1. View Photograph
@@ -434,7 +434,7 @@
 | Basic Flow | <ul><li>User clicks on a book</li><li>System brings up book information</li><li>User clicks on a picture</li><li>System brings up picture</li></ul> |
 | Exceptions | |
 | Notes | |
-| Related Artifacts | |
+| Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#8.3.1">US 08.03.01</a> |
 | Value | 2 |
 
 ## 9. Location
@@ -450,7 +450,7 @@
 | Basic Flow | <ul><li>Owner clicks on a book with an accepted borrower</li><li>System brings up book information</li><li>Owner clicks "Set Location" button</li><li>System brings up a location interface where geological location can be inputted</li><li>Owner inputs a location</li><li>Owner presses the "Send Location" button</li><li>System has location inputted so a user can easily look it up</li></ul> |
 | Exceptions | <ul><li>Invalid Location</li><li>No accepted borrower</li></ul>|
 | Notes | Must be able to input proper geological coordinates|
-| Related Artifacts | |
+| Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#9.1.1">US 09.01.01</a> |
 | Value | 5 |
 
 ### 9.2.1. Get Location
@@ -465,7 +465,7 @@
 | Basic Flow | <ul><li>User clicks on a book that has been accepted by the owner</li><li>System brings up book information</li><li>User clicks "Get Location" button</li></ul> |
 | Exceptions | <ul><li>No Location</li><li>Not accepted</li></ul>|
 | Notes | |
-| Related Artifacts | |
+| Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#9.2.1">US 09.02.01</a> |
 | Value | 5 |
 
 
@@ -482,7 +482,7 @@
 | Basic Flow | <ul><li>Owner rates Borrower</li><li>Borrower rating updated on their profile</li></ul>|
 | Exceptions | |
 | Notes | |
-| Related Artificants |[US 10.01.01]() |
+| Related Artificants | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#10.1.1">US 10.01.01</a> |
 | Value | 2 |
 
 ### 10.2.1. Rate Owner
@@ -497,7 +497,7 @@
 | Basic Flow | <ul><li>Borrower rates owner</li><li>Owner rating updated on their profile</li></ul>|
 | Exceptions | |
 | Notes | |
-| Related Artificants |[US 10.02.01]() |
+| Related Artificants | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#10.2.1">US 10.02.01</a> |
 | Value | 2 |
 
 ### 10.3.1. List of Best Owners 
@@ -512,7 +512,7 @@
 | Basic Flow | <ul><li>User filters owners by rating</li><li>System displays reorganized list of owners</li></ul>|
 | Exceptions | |
 | Notes | |
-| Related Artificants |[US 10.03.01]() |
+| Related Artificants | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#10.3.1">US 10.03.01</a> |
 | Value | 2 |
 
 ### 10.4.1. List of Best Borrowers 
@@ -527,5 +527,5 @@
 | Basic Flow | <ul><li>Owner opens requests list</li><li>System displays descending order list of highest rated borrowers</li></ul>|
 | Exceptions | |
 | Notes | |
-| Related Artificants |[US 10.04.01]() |
+| Related Artificants | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#10.4.1">US 10.04.01</a> |
 | Value | 2 |
