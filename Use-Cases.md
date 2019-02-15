@@ -195,7 +195,7 @@
 | Participating Actors     | Borrower          |
 | Goal      | To request available book         |
 | Trigger     | Borrower clicks "Request" button            |
-| Precondition        | Book is available               |
+| Precondition        | Book is available or Requested              |
 | Postcondition      | Book status is changed to "Requested"              |
 | Basic Flow | <ul><li>Borrower requests available book</li><li>Book status changes to "Requested"</li></ul>|
 | Exceptions | |
