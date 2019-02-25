@@ -503,7 +503,7 @@
 ### 10.3.1. List of Best Owners 
 | **Title** | **Description** |
 |-----------------|:-------------|
-| Name     | List of Best Lenders          |
+| Name     | List of Best Owners          |
 | Participating Actors     | User          |
 | Goal      | Display list of owners by rating        |
 | Trigger     | Click on filter by rating            |
