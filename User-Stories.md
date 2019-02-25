@@ -143,7 +143,7 @@ As an owner I want to be able to rate a borrower of my book.
 
 <h3 id = "10.2.1"> US 10.02.01</h3>
 
-As an borrower I want to be able to rate the lender I borrowed from.
+As an borrower I want to be able to rate the Owner I borrowed from.
 
 <h3 id = "10.3.1"> US 10.03.01</h3>
 
