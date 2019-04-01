@@ -17,7 +17,7 @@ Here you can find the definitions of the terminology used in BooKeep.
 | Requested | A user has requested to borrow a book. |
 | Shelf | From this screen a Borrower can view books that they have borrowed and requested from an Lender. From the Shelf the Borrower can also search for new books to borrow from Lenders. |
 | Stand | This screen displays the books that are available for other Borrowers to borrow. These books are physically owned by their respective Lender, who has added them to BooKeep. From the Stand the Lender can view, accept, or reject requests from other Borrowers. |
-| User | Any user of the app, whether a book borrower, owner, or both. |
+| User | Any user of the app, whether a book borrower, lender, or both. |
 | Username | The unique name associated with a user of the app. |
 
 
