@@ -3,11 +3,11 @@
 | **Title** | **Description** |
 |-----------------|:-------------|
 | Name     | AddBook          |
-| Participating Actors     | Book Owner          |
+| Participating Actors     | Book Lender          |
 | Goal      | To add a new book to Book Owner's list of books         |
 | Trigger     | Book Owner clicks the "Add Book" button             |
 | Precondition        |  Book owner has a title, author and ISBN to be added             |
-| Postcondition      |  A new book is added to Book Owner's list of books            |
+| Postcondition      |  A new book is added to Book Owner's stand            |
 | Basic Flow | <ul><li>System prompts Book Owner to enter title, author, description and ISBN for the book</li><li>Book owner enters a title, author, description and ISBN for the book/ Book owner scans barcode</li><li>System adds new book to Book Owner's list of books</li></ul>|
 | Exceptions | |
 | Notes | |
@@ -18,7 +18,7 @@
 | **Title** | **Description** |
 |-----------------|:-------------|
 | Name     |  ScanBook         |
-| Participating Actors     | Book Owner          |
+| Participating Actors     | Book Lender          |
 | Goal      | To get the description of the book by scanning the barcode         |
 | Trigger     | Book Owner clicks the "Scan Book" button             |
 | Precondition        |  Book Owner is on the "Add Book" page             |
@@ -33,9 +33,9 @@
 | **Title** | **Description** |
 |-----------------|:-------------|
 | Name     | SetBookStatus          |
-| Participating Actors     | Book Owner or Book Borrower         |
+| Participating Actors     | Book Lender or Book Borrower         |
 | Goal      | Sets appropriate status for book         |
-| Trigger     |  <ul><li>Book Owner adds new book to list</li><li>Book gets requested</li><li>Book Owner accepts request</li><li>Book is borrowed by Book Borrower</li></ul>            |
+| Trigger     |  <ul><li>Book Owner adds new book to list</li><li>Book gets requested</li><li>Book Lender accepts request</li><li>Book is borrowed by Book Borrower</li></ul>            |
 | Precondition        |  Book is added to list by Book Owner             |
 | Postcondition      |  Book has correct status            |
 | Basic Flow | System sets book status to available, requested, accepted or borrowed |
@@ -48,12 +48,12 @@
 | **Title** | **Description** |
 |-----------------|:-------------|
 | Name     | ViewListOfBooksOwned          |
-| Participating Actors     | Book Owner          |
+| Participating Actors     | Book Lender          |
 | Goal      | To display a list of all books owned         |
 | Trigger     | Book owner navigates to book list page             |
-| Precondition        |  Book Owner's list of books is non empty             |
-| Postcondition      |  The title and status of each book owned by Book Owner is shown            |
-| Basic Flow | <ul><li>Book owner navigates to book list page</li><li>List of books owned is shown</li></ul>|
+| Precondition        |  Book Lender's list of books is non empty             |
+| Postcondition      |  The title and status of each book owned by Book Lender is shown            |
+| Basic Flow | <ul><li>Book Lender navigates to book list page</li><li>List of books owned is shown</li></ul>|
 | Exceptions | |
 | Notes | |
 | Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#1.4.1">US 01.04.01</a> |
@@ -63,12 +63,12 @@
 | **Title** | **Description** |
 |-----------------|:-------------|
 | Name     | ViewListOfBooksOwnedFilteredByStatus          |
-| Participating Actors     | Book Owner          |
+| Participating Actors     | Book Lender          |
 | Goal      | To display the list of books owned with a particular status         |
-| Trigger     | Book Owner sets book list filter to a particular status             |
-| Precondition        |  Book owner is on the book list page             |
+| Trigger     | Book Lender sets book list filter to a particular status             |
+| Precondition        |  Book lender is on the book list page             |
 | Postcondition      |  List of books with a particular status is displayed            |
-| Basic Flow | <ul><li>Book owner sets list filter to particular status</li><li>List of books with particular status is displayed</li></ul>|
+| Basic Flow | <ul><li>Book lender sets list filter to particular status</li><li>List of books with particular status is displayed</li></ul>|
 | Exceptions | |
 | Notes | |
 | Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#1.5.1">US 01.05.01</a> |
@@ -78,12 +78,12 @@
 | **Title** | **Description** |
 |-----------------|:-------------|
 | Name     | View and Edit Book Details         |
-| Participating Actors     | Book Owner          |
+| Participating Actors     | Book Lender          |
 | Goal      | To display and edit the details of a book         |
-| Trigger     | Book Owner clicks on book list item/Book Owner clicks "Edit" button on details page             |
-| Precondition        |  Book Owner has at least one book item in book list             |
+| Trigger     | Book Lender clicks on book list item/Book Lender clicks "Edit" button on details page             |
+| Precondition        |  Book Lender has at least one book item in book list             |
 | Postcondition      |  Details of a book is displayed/ Book details updated            |
-| Basic Flow | <ul><li>Book Owner clicks on book list item</li><li>System displays book details</li><li>Book owner clicks "Edit" button</li><li>System prompts book owner to edit details of book</li><li>Book Owner clicks save</li><li>System displays updated book details</li></ul>|
+| Basic Flow | <ul><li>Book Lender clicks on book list item</li><li>System displays book details</li><li>Book Lender clicks "Edit" button</li><li>System prompts book Lender to edit details of book</li><li>Book Lender clicks save</li><li>System displays updated book details</li></ul>|
 | Exceptions | |
 | Notes | |
 | Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#1.6.1">US 01.06.01</a> |
@@ -93,12 +93,12 @@
 | **Title** | **Description** |
 |-----------------|:-------------|
 | Name     | DeleteBook          |
-| Participating Actors     | Book Owner          |
+| Participating Actors     | Book Lender          |
 | Goal      | To delete a book from list of books owned         |
-| Trigger     | Book Owner clicks the "Delete" button             |
-| Precondition        |  Book owner selects book to be deleted             |
+| Trigger     | Book Lender clicks the "Delete" button             |
+| Precondition        |  Book Lender selects book to be deleted             |
 | Postcondition      |  A book is deleted from book owner's list of books            |
-| Basic Flow | <ul><li>Book owner navigates to book details screen</li><li>Book owner clicks the delete button</li><li>Book is deleted and system returns to book list screen</li></ul>|
+| Basic Flow | <ul><li>Book lender navigates to book details screen</li><li>Book lender clicks the delete button</li><li>Book is deleted and system returns to book list screen</li></ul>|
 | Exceptions | |
 | Notes | |
 | Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#1.7.1">US 01.07.01</a> |
@@ -222,12 +222,12 @@
 | **Title** | **Description** |
 |-----------------|:-------------|
 | Name     | BookRequestNotification          |
-| Participating Actors     | Owner          |
-| Goal      | Display notification of request on Book Owner's book        |
-| Trigger     | Someone requests book owned by Book Owner            |
+| Participating Actors     | Book Lender          |
+| Goal      | Display notification of request on Book lender's book        |
+| Trigger     | Someone requests book owned by Book Lender            |
 | Precondition        | Status of book is available or requested               |
-| Postcondition      | Book owner notified of request on a book             |
-| Basic Flow | <ul><li>Someone requests book owned by Book Owner</li><li>System displays notification of book request to Book Owner</li></ul>|
+| Postcondition      | Book lender notified of request on a book             |
+| Basic Flow | <ul><li>Someone requests book owned by Book lender</li><li>System displays notification of book request to Book lender</li></ul>|
 | Exceptions | |
 | Notes | |
 | Related Artificants | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#4.3.1">US 04.03.01</a> |
@@ -237,12 +237,12 @@
 | **Title** | **Description** |
 |-----------------|:-------------|
 | Name     | ViewRequests          |
-| Participating Actors     | Owner          |
+| Participating Actors     | Book Lender          |
 | Goal      | Display list of requests on a book        |
 | Trigger     | Book Owner clicks status of book on book details page            |
 | Precondition        |  There exists requests for the book               |
 | Postcondition      | List of requests on a book displayed             |
-| Basic Flow | <ul><li>Book Owner navigates to book details page</li><li>Book owner clicks the status of the book</li><li>System displays list of requests along with the dates</li></ul>|
+| Basic Flow | <ul><li>Book lender navigates to book details page</li><li>Book lender clicks the status of the book</li><li>System displays list of requests along with the dates</li></ul>|
 | Exceptions | |
 | Notes | |
 | Related Artificants | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#4.4.1">US 04.04.01</a> |
@@ -253,7 +253,7 @@
 | **Title** | **Description** |
 |-----------------|:-------------|
 | Name     | Accept Request   |
-| Participating Actors     | Book owner |
+| Participating Actors     | Book lender |
 | Goal      | To have a selected request accepted, and have all others declined |
 | Trigger     | Owner clicks on view requests  |
 | Precondition        |   There exists requests for the selected book  |
@@ -269,7 +269,7 @@
 | **Title** | **Description** |
 |-----------------|:-------------|
 | Name     | Decline Request   |
-| Participating Actors     | Book owner |
+| Participating Actors     | Book lender |
 | Goal      | To have a selected request declined |
 | Trigger     | Owner clicks on view requests  |
 | Precondition        |   There exists requests for the selected book  |
@@ -285,7 +285,7 @@
 | **Title** | **Description** |
 |-----------------|:-------------|
 | Name     | Request Notification   |
-| Participating Actors     | Book Requester |
+| Participating Actors     | Book Borrower |
 | Goal      | Be informed when request is accepted |
 | Trigger     | Owner accepts my request  |
 | Precondition        |   User has requested a book   |
@@ -317,9 +317,9 @@
 | **Title** | **Description** |
 |-----------------|:-------------|
 | Name     | Hand Book Over   |
-| Participating Actors     | Book owner, Book borrower |
+| Participating Actors     | Book lender, Book borrower |
 | Goal      | Book status is changed to borrowed |
-| Trigger     | Book owner selects hand over book |
+| Trigger     | Book lender selects hand over book |
 | Precondition        |   Book request has been accepted   |
 | Postcondition      |  Notification sent to Book borrower |
 | Basic Flow | <ul><li>System brings up scanner<li>User scans ISBN<li>System sends notification to the book borrower |
@@ -369,8 +369,8 @@
 | Goal      | Return book by scanning ISBN code        |
 | Trigger     | Book Borrower clicks "Return Book" button            |
 | Precondition        |  Scanned book exists on the list of books borrowed by Book Borrower               |
-| Postcondition      | Notification sent to Book Owner             |
-| Basic Flow | <ul><li>Book Borrower clicks "Return Book" button</li><li>System opens camera</li><li>Book Borrower focuses camera onto ISBN code</li><li>System scans ISBN code and sends notification to Book Owner</li></ul>|
+| Postcondition      | Notification sent to Book lender             |
+| Basic Flow | <ul><li>Book Borrower clicks "Return Book" button</li><li>System opens camera</li><li>Book Borrower focuses camera onto ISBN code</li><li>System scans ISBN code and sends notification to Book lender</li></ul>|
 | Exceptions | |
 | Notes | |
 | Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#7.1.1">US 07.01.01</a> |
