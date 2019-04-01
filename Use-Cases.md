@@ -137,7 +137,20 @@
 | Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#2.2.1">US 02.02.01</a> |
 | Value | 3 |
 
-
+### 2.2.2. Add Profile Image
+| **Title** | **Description** |
+|-----------------|:-------------|
+| Name     | Add Profile Image   |
+| Participating Actors     | User          |
+| Goal      | Adding a profile picture to user profile|
+| Trigger     | A user clicks on image to input their own image |
+| Precondition        |   User has a profile   |
+| Postcondition      |    User has a profile with the picture they added         |
+| Basic Flow |<ul><li>user clicks image holder<li>User inputs own image<li>System updates user profile picture |
+| Exceptions |User is not signed in |
+| Notes | |
+| Related Artifacts | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#2.2.1">US 02.02.01</a> |
+| Value | 3 |
 
 ### 2.3.1. Search For Profile
 | **Title** | **Description** |
@@ -498,34 +511,4 @@
 | Exceptions | |
 | Notes | |
 | Related Artificants | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#10.2.1">US 10.02.01</a> |
-| Value | 2 |
-
-### 10.3.1. List of Best Owners 
-| **Title** | **Description** |
-|-----------------|:-------------|
-| Name     | List of Best Owners          |
-| Participating Actors     | User          |
-| Goal      | Display list of owners by rating        |
-| Trigger     | Click on filter by rating            |
-| Precondition        |                |
-| Postcondition      | List is displayed organized in descending order of ratings              |
-| Basic Flow | <ul><li>User filters owners by rating</li><li>System displays reorganized list of owners</li></ul>|
-| Exceptions | |
-| Notes | |
-| Related Artificants | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#10.3.1">US 10.03.01</a> |
-| Value | 2 |
-
-### 10.4.1. List of Best Borrowers 
-| **Title** | **Description** |
-|-----------------|:-------------|
-| Name     | List of Best Borrowers          |
-| Participating Actors     | Book Owner          |
-| Goal      | Display requests list in order of highest rated borrowers        |
-| Trigger     |            |
-| Precondition        | Books have been requested from the owner               |
-| Postcondition      | Request list is ordered              |
-| Basic Flow | <ul><li>Owner opens requests list</li><li>System displays descending order list of highest rated borrowers</li></ul>|
-| Exceptions | |
-| Notes | |
-| Related Artificants | <a href="https://github.com/cmput301w19t23/BooKeep/wiki/User-Stories#10.4.1">US 10.04.01</a> |
 | Value | 2 |
